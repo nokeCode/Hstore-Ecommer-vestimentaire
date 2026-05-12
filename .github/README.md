@@ -16,22 +16,22 @@
 ## 📸 Aperçu du Projet
 
 ### Page d'Accueil
-![Landing Page](screen/landingPage.webp)
+![Landing Page](../screen/landingPage.webp)
 
 ### Catalogue des Produits
-![Catalogue](screen/hstore_catalogue.webp)
+![Catalogue](../screen/hstore_catalogue.webp)
 
 ### Détails du Produit
-![Produit Individuel](screen/protui_individuel.webp)
+![Produit Individuel](../screen/protui_individuel.webp)
 
 ### Panier d'Achat
-![Panier](screen/hstore_Panier.webp)
+![Panier](../screen/hstore_Panier.webp)
 
 ### Profil Utilisateur
-![Profil](screen/Hstore_profie.webp)
+![Profil](../screen/Hstore_profie.webp)
 
 ### Paiement
-![Paiement](screen/paiement.webp)
+![Paiement](../screen/paiement.webp)
 
 ---
 
