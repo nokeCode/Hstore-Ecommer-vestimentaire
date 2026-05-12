@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Robe d'été fleurie Zara",
+    "slug": "robe-ete-fleurie-zara",
+    "description": "Robe légère en coton bio à motifs floraux",
+    "price": 59.99,
+    "stock": 45,
+    "category": "Robes Femme",
+    "brand": "Zara"
+  },
+  {
+    "name": "Robe de cocktail Sandro",
+    "slug": "robe-cocktail-sandro",
+    "description": "Robe courte en satin noir pour occasions spéciales",
+    "price": 229.99,
+    "stock": 12,
+    "category": "Robes Femme",
+    "brand": "Sandro"
+  },
+  {
+    "name": "Chemise slim Hugo Boss",
+    "slug": "chemise-slim-hugo-boss",
+    "description": "Chemise homme coton stretch, col boutonné",
+    "price": 129.99,
+    "stock": 30,
+    "category": "Chemises Homme",
+    "brand": "Hugo Boss"
+  },
+  {
+    "name": "T-shirt logo Lacoste",
+    "slug": "tshirt-logo-lacoste",
+    "description": "T-shirt coton classique avec logo brodé",
+    "price": 69.99,
+    "stock": 75,
+    "category": "T-shirts Homme",
+    "brand": "Lacoste"
+  },
+  {
+    "name": "Body bébé Petit Bateau",
+    "slug": "body-bebe-petit-bateau",
+    "description": "Body manches courtes en coton biologique",
+    "price": 24.99,
+    "stock": 120,
+    "category": "Bebe (0-3 ans)",
+    "brand": "Petit Bateau"
+  },
+  {
+    "name": "Jupe plissée Maje",
+    "slug": "jupe-plissee-maje",
+    "description": "Jupe midi en soie synthétique plissée",
+    "price": 89.99,
+    "stock": 25,
+    "category": "Jupes & Shorts Femme",
+    "brand": "Maje"
+  },
+  {
+    "name": "Short en jean Levi's",
+    "slug": "short-jean-levis",
+    "description": "Short décontracté en denim stretch",
+    "price": 59.99,
+    "stock": 50,
+    "category": "Jupes & Shorts Femme",
+    "brand": "Levi's"
+  },
+  {
+    "name": "Costume 3 pièces Boss",
+    "slug": "costume-3-pieces-boss",
+    "description": "Costume en laine super 110 avec gilet",
+    "price": 699.99,
+    "stock": 8,
+    "category": "Mode Homme",
+    "brand": "Hugo Boss"
+  },
+  {
+    "name": "Baskets Stan Smith Adidas",
+    "slug": "baskets-stan-smith-adidas",
+    "description": "Baskets en cuir vegan avec détails verts",
+    "price": 99.99,
+    "stock": 40,
+    "category": "Unisexe",
+    "brand": "Adidas"
+  },
+  {
+    "name": "Pull col rond Sandro",
+    "slug": "pull-col-rond-sandro",
+    "description": "Pull en cachemire doux et chaud",
+    "price": 159.99,
+    "stock": 18,
+    "category": "Hauts Femme",
+    "brand": "Sandro"
+  },
+  {
+    "name": "Jean skinny Zara",
+    "slug": "jean-skinny-zara",
+    "description": "Jean slim stretch à la taille haute",
+    "price": 49.99,
+    "stock": 60,
+    "category": "Pantalons Femme",
+    "brand": "Zara"
+  },
+  {
+    "name": "Blazer structuré Maje",
+    "slug": "blazer-structure-maje",
+    "description": "Blazer en laine avec épaulettes",
+    "price": 279.99,
+    "stock": 15,
+    "category": "Vestes Femme",
+    "brand": "Maje"
+  },
+  {
+    "name": "T-shirt graphique Tommy",
+    "slug": "tshirt-graphique-tommy",
+    "description": "T-shirt coton avec logo brodé",
+    "price": 45.99,
+    "stock": 85,
+    "category": "T-shirts Homme",
+    "brand": "Tommy Hilfiger"
+  },
+  {
+    "name": "Chino slim Lacoste",
+    "slug": "chino-slim-lacoste",
+    "description": "Pantalon chino en coton stretch",
+    "price": 79.99,
+    "stock": 35,
+    "category": "Pantalons Homme",
+    "brand": "Lacoste"
+  },
+  {
+    "name": "Veste bomber Boss",
+    "slug": "veste-bomber-boss",
+    "description": "Veste légère en nylon recyclé",
+    "price": 349.99,
+    "stock": 10,
+    "category": "Vestes Homme",
+    "brand": "Hugo Boss"
+  },
+  {
+    "name": "Robe fillette Jacadi",
+    "slug": "robe-fillette-jacadi",
+    "description": "Robe en popeline de coton à motifs",
+    "price": 49.99,
+    "stock": 42,
+    "category": "Fille (4-14 ans)",
+    "brand": "Jacadi"
+  },
+  {
+    "name": "Ensemble bébé Okaidi",
+    "slug": "ensemble-bebe-okaidi",
+    "description": "Pantalon + body en coton bio",
+    "price": 34.99,
+    "stock": 78,
+    "category": "Bebe (0-3 ans)",
+    "brand": "Okaidi"
+  },
+  {
+    "name": "Legging sport Nike",
+    "slug": "legging-sport-nike",
+    "description": "Legging technique pour le running",
+    "price": 64.99,
+    "stock": 55,
+    "category": "Sportswear Unisexe",
+    "brand": "Nike"
+  },
+  {
+    "name": "Maillot de bain Adidas",
+    "slug": "maillot-bain-adidas",
+    "description": "Short de bain anti-chlore",
+    "price": 39.99,
+    "stock": 90,
+    "category": "Maillots de bain Unisexe",
+    "brand": "Adidas"
+  },
+  {
+    "name": "Bonnet laine Petit Bateau",
+    "slug": "bonnet-laine-petit-bateau",
+    "description": "Bonnet en laine mérinos douce",
+    "price": 19.99,
+    "stock": 110,
+    "category": "Accessoires Unisexe",
+    "brand": "Petit Bateau"
+  }
+]

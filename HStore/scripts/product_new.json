@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Robe midi fleurie Zara",
+    "slug": "robe-midi-fleurie-zara",
+    "description": "Robe en viscose à motifs floraux, longueur midi",
+    "price": 45.99,
+    "stock": 32,
+    "category": "Robes Femme",
+    "brand": "Zara"
+  },
+  {
+    "name": "Robe cocktail Sandro",
+    "slug": "robe-cocktail-sandro",
+    "description": "Robe en satin noir avec détails dentelle",
+    "price": 189.99,
+    "stock": 15,
+    "category": "Robes Femme",
+    "brand": "Sandro"
+  },
+  {
+    "name": "Chemise slim Hugo Boss",
+    "slug": "chemise-slim-hugo-boss",
+    "description": "Chemise en coton égyptien, col classique",
+    "price": 129.99,
+    "stock": 28,
+    "category": "Chemises Homme",
+    "brand": "Hugo Boss"
+  },
+  {
+    "name": "T-shirt logo Lacoste",
+    "slug": "tshirt-logo-lacoste",
+    "description": "T-shirt en coton piqué avec logo brodé",
+    "price": 59.99,
+    "stock": 64,
+    "category": "T-shirts Homme",
+    "brand": "Lacoste"
+  },
+  {
+    "name": "Body bébé Petit Bateau",
+    "slug": "body-bebe-petit-bateau",
+    "description": "Body en coton bio à pressions",
+    "price": 22.99,
+    "stock": 112,
+    "category": "bebe (0-3 ans)",
+    "brand": "Petit Bateau"
+  },
+  {
+    "name": "Jupe plissée Zara",
+    "slug": "jupe-plissee-zara",
+    "description": "Jupe midi en soie synthétique",
+    "price": 39.99,
+    "stock": 47,
+    "category": "Jupes & Shorts Femme",
+    "brand": "Zara"
+  },
+  {
+    "name": "Short en jean Levi's",
+    "slug": "short-jean-levis",
+    "description": "Short décontracté en denim stretch",
+    "price": 49.99,
+    "stock": 68,
+    "category": "Jupes & Shorts Femme",
+    "brand": "Levi's"
+  },
+  {
+    "name": "Costume 3 pièces Hugo Boss",
+    "slug": "costume-3-pieces-hugo-boss",
+    "description": "Costume en laine super 110",
+    "price": 599.99,
+    "stock": 8,
+    "category": "Mode Homme",
+    "brand": "Hugo Boss"
+  },
+  {
+    "name": "Chaussures bateau Tommy",
+    "slug": "chaussures-bateau-tommy",
+    "description": "Derbies en cuir verni",
+    "price": 149.99,
+    "stock": 29,
+    "category": "Unisexe",
+    "brand": "Tommy Hilfiger"
+  }
+]

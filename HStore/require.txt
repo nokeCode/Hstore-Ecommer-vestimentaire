@@ -1,0 +1,93 @@
+les templates avec leur explications 
+
+ACCOUNTS 
+    signin.html	Connexion utilisateur (formulaire email/mot de passe)
+    signup.html	Inscription nouveau compte
+    account.html	Tableau de bord utilisateur (commandes, infos perso)
+    wishlist.html	Liste de souhaits (produits favoris)
+
+CART
+    cart.html	Panier utilisateur (liste des articles, quantités, sous-total)
+    checkout.html	Tunnel de commande (adresse, paiement, validation)
+
+CORE
+    home.html	Page d'accueil (slider, produits phares, promotions)
+    about.html	Page "À propos" (histoire de la boutique, équipe)
+    contact.html	Formulaire de contact (email, message)
+    faq.html	Questions fréquentes (accordéon)
+    subscribe.html	Formulaire d'abonnement à la newsletter
+    base.html	Template parent avec la structure HTML de base (DOCTYPE, head, etc.)
+    header.html	Barre de navigation principale (logo, menu, icônes panier/compte)
+    footer.html	Pied de page (liens utiles, newsletter, copyright)
+    top-page.html	Bannière/barre supérieure (promotions, liens rapides)
+    404.html	Page d'erreur 404 personnalisée
+
+ORDERS
+    order-confirmation.html	Page de confirmation après paiement
+
+PRODUCTS
+    shop.html	Page catalogue liste tous les produits (filtres, pagination)
+    single-product.html	Détail d'un produit (galerie, description, options d'achat)
+    compar.html	Page de comparaison entre produits
+
+REVIEWS
+    add_review.html	Formulaire pour poster un avis (note + commentaire).	Lien depuis single-product.html ou page dédiée.
+    review_list.html	Affiche tous les avis d’un produit (avec pagination).	Section de single-product.html ou page séparée.
+    _reviews.html (partiel)	Affiche un bloc d’avis réutilisable.	Inclus dans single-product.html.
+
+
+
+7. Templates Supplémentaires Recommandés
+
+    search-results.html	Résultats de recherche
+    terms.html	Conditions générales de vente
+    privacy-policy.html	Politique de confidentialité
+    blog.html	Page blog (si intégration d'articles)
+
+## Version Simple pour Portfolio Étudiant 🎓
+
+Parfait ! Voici une version **simplifiée et réaliste** que vous pouvez réaliser en **1 à 2 mois** pour votre portfolio :
+
+---
+
+## 📋 **CE QU'IL FAUT ABSOLUMENT (MVP Admin)**
+
+### **1. Dashboard Principal** (1 semaine)
+- **3-4 KPI essentiels** : nombre de produits, commandes en attente, chiffre d'affaires du mois
+- **1 graphique simple** : ventes des 7 derniers jours
+- **Dernières commandes** (liste rapide)
+- **Alerte stocks bas** (si stock < 5)
+
+### **2. Gestion des Produits** (2-3 semaines)
+- **Liste des produits** avec recherche et filtres simples
+- **Ajout/Modification de produit** :
+  - Nom, description, prix, stock
+  - Upload d'1 image principale
+  - Catégorie (simple)
+- **Suppression** (avec confirmation)
+- **Activer/Désactiver** un produit
+
+### **3. Gestion des Catégories** (1 semaine)
+- **CRUD complet** des catégories
+- Nom et description uniquement (pas d'arborescence complexe)
+
+### **4. Gestion des Commandes** (2 semaines)
+- **Liste des commandes** avec filtres par statut
+- **Détail d'une commande** :
+  - Produits commandés
+  - Informations client
+  - Montant total
+- **Changer le statut** (En attente → En préparation → Expédiée → Livrée)
+- **Annuler une commande**
+
+### **5. Gestion des Clients** (1 semaine)
+- **Liste des clients** (email, nom, date d'inscription)
+- **Voir les commandes d'un client**
+- **Bloquer/Débloquer** un client
+
+### **6. Authentification & Profil** (1 semaine)
+- Login/Logout admin
+- 2-3 comptes admin possibles
+- Protection des pages (décorateur `@login_required`)
+
+-

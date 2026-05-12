@@ -1,0 +1,93 @@
+[
+  {
+    "product": "Robe midi fleurie Zara",
+    "image": "image/Femme/Robes Femme/Zara/robes_femme_zara (14).jpeg",
+    "is_main": true
+  },
+  {
+    "product": "Robe midi fleurie Zara",
+    "image": "image/Femme/Robes Femme/Zara/robes_femme_zara (11).jpeg",
+    "is_main": false
+  },
+  {
+    "product": "Robe cocktail Sandro",
+    "image": "image/Femme/Robes Femme/Sandro/mode_femme_sandro (35).jpeg",
+    "is_main": true
+  },
+  {
+    "product": "Robe cocktail Sandro",
+    "image": "image/Femme/Robes Femme/Sandro/mode_femme_sandro (36).jpeg",
+    "is_main": false
+  },
+  {
+    "product": "Chemise slim Hugo Boss",
+    "image": "image/Homme/Chemise Home/Hugo/chemise_homme_hugo (1).jpeg",
+    "is_main": true
+  },
+  {
+    "product": "Chemise slim Hugo Boss",
+    "image": "image/Homme/Chemise Home/Hugo/chemise_homme_hugo (3).jpeg",
+    "is_main": false
+  },
+  {
+    "product": "T-shirt logo Lacoste",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": true
+  },
+  {
+    "product": "T-shirt logo Lacoste",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": false
+  },
+  {
+    "product": "Body bébé Petit Bateau",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": true
+  },
+  {
+    "product": "Body bébé Petit Bateau",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": false
+  },
+  {
+    "product": "Jupe plissée Zara",
+    "image": "image/Femme/Jupes & short Femme/Zara/jupes_et_short_zara (2).webp",
+    "is_main": true
+  },
+  {
+    "product": "Jupe plissée Zara",
+    "image": "image/Femme/Jupes & short Femme/Zara/jupes_et_short_zara (1).webp",
+    "is_main": false
+  },
+  {
+    "product": "Short en jean Levi's",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": true
+  },
+  {
+    "product": "Short en jean Levi's",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": false
+  },
+  {
+    "product": "Costume 3 pièces Hugo Boss",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": true
+  },
+  {
+    "product": "Costume 3 pièces Hugo Boss",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": false
+  },
+  {
+    "product": "Chaussures bateau Tommy",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": true
+  },
+  {
+    "product": "Chaussures bateau Tommy",
+    "image": "images/homme/tshirts/Lacoste/tshirt1.jpg",
+    "is_main": false
+  }
+  
+]
